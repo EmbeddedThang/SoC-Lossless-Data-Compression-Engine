@@ -1,7 +1,0 @@
-build/
-work/
-*.vcd
-*.wlf
-*.vvp
-transcript
-modelsim.ini
