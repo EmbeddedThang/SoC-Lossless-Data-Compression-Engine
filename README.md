@@ -2,8 +2,6 @@
 
 Phần thiết kế và kiểm chứng bộ **Run-Length Encoding (RLE)** bằng Verilog cho đề tài SoC – Lossless Data Compression Engine.
 
-**Người thực hiện:** Nguyễn Việt Thành — MSSV 23200144.  
-**Nhánh:** `RLE`. **Nền tảng hướng tới:** DE2-115 (Cyclone IV E), kết nối với hệ thống Nios II qua một khối giao tiếp riêng.
 
 ## 1. Phạm vi và trạng thái
 
